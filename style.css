@@ -499,13 +499,20 @@ body{
     }
 }
 
-@media screen and (max-width: 600px) {
+@media screen and (max-width: 420px) {
     body{
         font-size: 10px;
         padding: 2%;
     }
-    .header__s2{
+    .header__s2,
+    .header__s1{
         display: none;
+    }
+    .navbar{
+        width: 200px;
+    }
+    .menu{
+        gap: 20px;
     }
     .brand__box{
         display: flex;
@@ -529,7 +536,7 @@ body{
     .interested__s2 img,
     .interested__s3 img,
     .interested__s4 img{
-        width: 200px;
+        width: 150px;
     }
     .food__s0{
         justify-content: space-evenly;
@@ -539,13 +546,13 @@ body{
     .food__s2,
     .food__s3,
     .food__s4{
-        width: 200px;
+        width: 150px;
     }
     .food__s1 img,
     .food__s2 img,
     .food__s3 img,
     .food__s4 img{
-        width: 200px;
+        width: 150px;
     }
     .nexttrip__s0{
         justify-content: space-evenly;
@@ -555,7 +562,7 @@ body{
     .nexttrip__s2 img,
     .nexttrip__s3 img,
     .nexttrip__s4 img{
-        width: 200px;
+        width: 150px;
     }
     .iconicplaces__s0{
         justify-content: space-evenly;
@@ -565,7 +572,7 @@ body{
     .iconicplaces__s2 img,
     .iconicplaces__s3 img,
     .iconicplaces__s4 img{
-        width: 200px;
+        width: 150px;
     }
     .country,
     .currency{
@@ -574,6 +581,9 @@ body{
         font-size: 10px;
         padding: 1px;
         border: 1px solid black;
+    }
+    .footer{
+        padding: 10px;
     }
 
 }
