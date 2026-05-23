@@ -499,10 +499,111 @@ body{
     }
 }
 
+@media screen and (max-width: 600px) {
+    body{
+        font-size: 10px;
+        padding: 2%;
+    }
+    .header{
+        justify-content: center;
+        gap: 10px;
+        padding-bottom: 10px;
+    }
+    .header__s1{
+        padding: 5px;
+        height: 22px;
+    }
+    .header__s2{
+        display: none;
+    }
+    .navbar{
+        width: 200px;
+        padding: 7px;
+    }
+    .menu{
+        gap: 20px;
+    }
+    .brand__box{
+        display: flex;
+        justify-content: space-around;
+        flex-direction: column-reverse;
+        align-items: center;
+        height: auto;
+        padding: 10px;
+    }
+    .image img{
+        width: 200px;
+    }
+    .text{
+        margin-top: 0px;
+    }
+    .interested__s0{
+        justify-content: space-evenly;
+        gap: 20px;
+    }
+    .interested__s1 img,
+    .interested__s2 img,
+    .interested__s3 img,
+    .interested__s4 img{
+        width: 200px;
+    }
+    .food__s0{
+        justify-content: space-evenly;
+        gap: 20px;
+    }
+    .food__s1,
+    .food__s2,
+    .food__s3,
+    .food__s4{
+        width: 200px;
+    }
+    .food__s1 img,
+    .food__s2 img,
+    .food__s3 img,
+    .food__s4 img{
+        width: 200px;
+    }
+    .nexttrip__s0{
+        justify-content: space-evenly;
+        gap: 20px;
+    }
+    .nexttrip__s1 img,
+    .nexttrip__s2 img,
+    .nexttrip__s3 img,
+    .nexttrip__s4 img{
+        width: 200px;
+    }
+    .iconicplaces__s0{
+        justify-content: space-evenly;
+        gap: 20px;
+    }
+    .iconicplaces__s1 img,
+    .iconicplaces__s2 img,
+    .iconicplaces__s3 img,
+    .iconicplaces__s4 img{
+        width: 200px;
+    }
+    .country,
+    .currency{
+        width: 50px;
+        height: 25px;
+        font-size: 10px;
+        padding: 1px;
+        border: 1px solid black;
+    }
+    .footer{
+        padding: 10px;
+    }
+
+}
+
 @media screen and (max-width: 420px) {
     body{
         font-size: 10px;
         padding: 2%;
+    }
+    .header{
+        padding-bottom: 10px;
     }
     .header__s2,
     .header__s1{
@@ -510,6 +611,7 @@ body{
     }
     .navbar{
         width: 200px;
+        padding: 7px;
     }
     .menu{
         gap: 20px;
